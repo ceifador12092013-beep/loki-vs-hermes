@@ -1,0 +1,36 @@
+name: Unzip
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  unzip:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Extract ZIP
+        run: |
+          python3 - << 'PY'
+          import zipfile, pathlib, shutil
+          zipfile.ZipFile('loki-vs-hermes-codigo.zip').extractall('/tmp/extracted')
+          root = pathlib.Path('/tmp/extracted')
+          entries = list(root.iterdir())
+          src = entries[0] if len(entries) == 1 and entries[0].is_dir() else root
+          for p in list(src.iterdir()):
+              dest = pathlib.Path('.') / p.name
+              if dest.exists():
+                  shutil.rmtree(dest) if dest.is_dir() else dest.unlink()
+              shutil.move(str(p), str(dest))
+          print('extracted from', src)
+          PY
+          ls -la
+          ls -la .github/workflows || true
+          rm -f loki-vs-hermes-codigo.zip
+      - name: Commit extracted files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git status --short
+          git commit -m "Extract loki-vs-hermes-codigo.zip" || echo "nothing to commit"
+          git push
