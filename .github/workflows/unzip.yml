@@ -3,7 +3,6 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
-  workflows: write
 jobs:
   unzip:
     runs-on: ubuntu-latest
@@ -26,6 +25,7 @@ jobs:
           PY
           ls -la
           ls -la .github/workflows || true
+          for f in .github/workflows/*; do if [ "$f" != ".github/workflows/unzip.yml" ] && [ -f "$f" ]; then cp "$f" "./$(basename "$f").txt"; rm "$f"; echo "moved $f to $(basename "$f").txt"; fi; done
           rm -f loki-vs-hermes-codigo.zip
       - name: Commit extracted files
         run: |
