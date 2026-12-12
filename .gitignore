@@ -1,0 +1,12 @@
+node_modules/
+renders/
+final-shots/
+audio-seg/
+*.mp4
+*.log
+concat-*.txt
+video-only.mp4
+audio-only.m4a
+# *.toon.json são gerados por build-chars.mjs + customize.mjs
+# (o workflow do GitHub Actions roda os dois antes de renderizar).
+*.toon.json
