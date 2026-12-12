@@ -14,14 +14,14 @@
     {
       "id": "loki",
       "character": "loki",
-      "x": 310,
+      "x": 210,
       "y": 1640,
       "scale": 1.35
     },
     {
       "id": "hermes",
       "character": "hermes",
-      "x": 770,
+      "x": 870,
       "y": 1640,
       "scale": 1.2,
       "flip": true
@@ -87,6 +87,18 @@
     {
       "at": 0,
       "actor": "loki",
+      "action": "face",
+      "direction": "right"
+    },
+    {
+      "at": 0,
+      "actor": "hermes",
+      "action": "face",
+      "direction": "left"
+    },
+    {
+      "at": 0,
+      "actor": "loki",
       "action": "play",
       "clip": "stance"
     },
@@ -138,5 +150,37 @@
       "zoom": 1.05,
       "duration": 2
     }
-  ]
+  ],
+  "tracks": {
+    "actors.loki.x": [
+      [
+        0,
+        210
+      ],
+      [
+        1.2,
+        310,
+        "easeOut"
+      ],
+      [
+        5,
+        310
+      ]
+    ],
+    "actors.hermes.x": [
+      [
+        0,
+        870
+      ],
+      [
+        1.2,
+        770,
+        "easeOut"
+      ],
+      [
+        5,
+        770
+      ]
+    ]
+  }
 }

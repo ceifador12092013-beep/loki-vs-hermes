@@ -55,6 +55,18 @@
     {
       "at": 0,
       "actor": "loki",
+      "action": "face",
+      "direction": "right"
+    },
+    {
+      "at": 0,
+      "actor": "hermes",
+      "action": "face",
+      "direction": "left"
+    },
+    {
+      "at": 0,
+      "actor": "loki",
       "action": "play",
       "clip": "power"
     },
@@ -62,16 +74,20 @@
       "at": 0,
       "actor": "hermes",
       "action": "play",
-      "clip": "idle"
+      "clip": "stance"
     },
     {
-      "at": 0.8,
+      "at": 1.05,
       "actor": "hermes",
-      "action": "walkTo",
-      "x": 420,
-      "y": 1640,
-      "duration": 0.7,
+      "action": "play",
       "clip": "run"
+    },
+    {
+      "at": 1.05,
+      "actor": "hermes",
+      "action": "afterimage",
+      "duration": 0.45,
+      "count": 5
     },
     {
       "at": 1.5,
@@ -98,10 +114,22 @@
       "scale": 1.5
     },
     {
-      "at": 1.7,
+      "at": 1.6,
       "actor": "loki",
       "action": "play",
       "clip": "knocked"
+    },
+    {
+      "at": 2.4,
+      "actor": "hermes",
+      "action": "play",
+      "clip": "stance"
+    },
+    {
+      "at": 3.2,
+      "actor": "loki",
+      "action": "play",
+      "clip": "stance"
     },
     {
       "at": 1.2,
@@ -121,6 +149,44 @@
     }
   ],
   "tracks": {
+    "actors.hermes.x": [
+      [
+        0,
+        770
+      ],
+      [
+        1.05,
+        770
+      ],
+      [
+        1.45,
+        420,
+        "easeOut"
+      ],
+      [
+        5,
+        420
+      ]
+    ],
+    "actors.loki.x": [
+      [
+        0,
+        310
+      ],
+      [
+        1.6,
+        310
+      ],
+      [
+        1.95,
+        248,
+        "easeOut"
+      ],
+      [
+        5,
+        248
+      ]
+    ],
     "props.dagger.x": [
       [
         1,
@@ -128,7 +194,7 @@
       ],
       [
         1.6,
-        700
+        770
       ]
     ],
     "props.dagger.y": [
@@ -139,6 +205,16 @@
       [
         1.6,
         1300
+      ]
+    ],
+    "props.dagger.rotation": [
+      [
+        1,
+        90
+      ],
+      [
+        1.6,
+        450
       ]
     ],
     "props.dagger.opacity": [

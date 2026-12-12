@@ -14,7 +14,7 @@
     {
       "id": "loki",
       "character": "loki",
-      "x": 310,
+      "x": 268,
       "y": 1640,
       "scale": 1.35
     },
@@ -31,11 +31,20 @@
     {
       "id": "caduceus",
       "art": "<g>\n<rect x=\"-7\" y=\"-190\" width=\"14\" height=\"380\" rx=\"6\" fill=\"#c9a227\" stroke=\"#241f2e\" stroke-width=\"3\"/>\n<circle cx=\"0\" cy=\"-196\" r=\"16\" fill=\"#ffd23f\" stroke=\"#241f2e\" stroke-width=\"3\"/>\n<path d=\"M-12,-180 C-50,-210 -70,-200 -78,-170 C-55,-175 -35,-165 -14,-155 Z\" fill=\"#ffffff\" stroke=\"#241f2e\" stroke-width=\"3\" stroke-linejoin=\"round\"/>\n<path d=\"M12,-180 C50,-210 70,-200 78,-170 C55,-175 35,-165 14,-155 Z\" fill=\"#ffffff\" stroke=\"#241f2e\" stroke-width=\"3\" stroke-linejoin=\"round\"/>\n<path d=\"M0,-150 C-38,-110 38,-70 0,-30 C-38,10 38,50 0,90 C-20,110 -28,130 -20,150\" fill=\"none\" stroke=\"#2e8b57\" stroke-width=\"9\" stroke-linecap=\"round\"/>\n<path d=\"M0,-150 C38,-110 -38,-70 0,-30 C38,10 -38,50 0,90 C20,110 28,130 20,150\" fill=\"none\" stroke=\"#39d353\" stroke-width=\"9\" stroke-linecap=\"round\"/>\n<circle cx=\"-20\" cy=\"150\" r=\"9\" fill=\"#2e8b57\" stroke=\"#241f2e\" stroke-width=\"2.5\"/>\n<circle cx=\"20\" cy=\"150\" r=\"9\" fill=\"#39d353\" stroke=\"#241f2e\" stroke-width=\"2.5\"/>\n</g>",
-      "x": 620,
-      "y": 1000,
+      "x": 700,
+      "y": 1050,
       "scale": 0.9,
       "rotation": -30,
       "z": 5
+    },
+    {
+      "id": "zzz",
+      "art": "<g font-family=\"DejaVu Sans, sans-serif\" font-weight=\"900\" fill=\"#a7c8ff\" stroke=\"#241f2e\" stroke-width=\"5\" paint-order=\"stroke\">\n<text x=\"-60\" y=\"40\" font-size=\"64\">Z</text>\n<text x=\"-5\" y=\"-15\" font-size=\"88\">Z</text>\n<text x=\"60\" y=\"-85\" font-size=\"118\">Z</text>\n</g>",
+      "x": 290,
+      "y": 1180,
+      "scale": 0.9,
+      "opacity": 1,
+      "z": 6
     }
   ],
   "layers": [
@@ -59,6 +68,18 @@
   "script": [
     {
       "at": 0,
+      "actor": "loki",
+      "action": "face",
+      "direction": "right"
+    },
+    {
+      "at": 0,
+      "actor": "hermes",
+      "action": "face",
+      "direction": "left"
+    },
+    {
+      "at": 0,
       "actor": "hermes",
       "action": "play",
       "clip": "cheer"
@@ -68,6 +89,12 @@
       "actor": "hermes",
       "action": "play",
       "clip": "pointUp"
+    },
+    {
+      "at": 3.2,
+      "actor": "hermes",
+      "action": "play",
+      "clip": "cheer"
     },
     {
       "at": 0.2,
@@ -92,5 +119,42 @@
       "duration": 1.5,
       "scale": 1.2
     }
-  ]
+  ],
+  "tracks": {
+    "props.caduceus.y": [
+      [
+        0,
+        1050
+      ],
+      [
+        1.5,
+        960,
+        "easeOut"
+      ],
+      [
+        5.5,
+        960
+      ]
+    ],
+    "props.zzz.y": [
+      [
+        0,
+        1180
+      ],
+      [
+        5.5,
+        1040
+      ]
+    ],
+    "props.zzz.scale": [
+      [
+        0,
+        0.9
+      ],
+      [
+        5.5,
+        1.1
+      ]
+    ]
+  }
 }

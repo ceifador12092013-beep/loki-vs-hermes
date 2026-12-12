@@ -14,14 +14,14 @@
     {
       "id": "loki",
       "character": "loki",
-      "x": 310,
+      "x": 362,
       "y": 1640,
       "scale": 1.35
     },
     {
       "id": "hermes",
       "character": "hermes",
-      "x": 770,
+      "x": 718,
       "y": 1640,
       "scale": 1.2,
       "flip": true
@@ -55,14 +55,26 @@
     {
       "at": 0,
       "actor": "loki",
+      "action": "face",
+      "direction": "right"
+    },
+    {
+      "at": 0,
+      "actor": "hermes",
+      "action": "face",
+      "direction": "left"
+    },
+    {
+      "at": 0,
+      "actor": "loki",
       "action": "play",
-      "clip": "idle"
+      "clip": "stance"
     },
     {
       "at": 0,
       "actor": "hermes",
       "action": "play",
-      "clip": "idle"
+      "clip": "stance"
     },
     {
       "at": 0,
@@ -105,16 +117,54 @@
       "at": 3.5,
       "actor": "loki",
       "action": "play",
-      "clip": "stance"
+      "clip": "power"
     },
     {
       "at": 3.5,
       "actor": "hermes",
       "action": "play",
-      "clip": "stance"
+      "clip": "power"
     }
   ],
   "tracks": {
+    "actors.loki.x": [
+      [
+        0,
+        362
+      ],
+      [
+        3.5,
+        362
+      ],
+      [
+        4.5,
+        400,
+        "easeInOut"
+      ],
+      [
+        5,
+        400
+      ]
+    ],
+    "actors.hermes.x": [
+      [
+        0,
+        718
+      ],
+      [
+        3.5,
+        718
+      ],
+      [
+        4.5,
+        680,
+        "easeInOut"
+      ],
+      [
+        5,
+        680
+      ]
+    ],
     "props.dust.opacity": [
       [
         0,

@@ -65,6 +65,18 @@
     {
       "at": 0,
       "actor": "loki",
+      "action": "face",
+      "direction": "right"
+    },
+    {
+      "at": 0,
+      "actor": "hermes",
+      "action": "face",
+      "direction": "left"
+    },
+    {
+      "at": 0,
+      "actor": "loki",
       "action": "play",
       "clip": "power"
     },
@@ -73,6 +85,25 @@
       "actor": "hermes",
       "action": "play",
       "clip": "power"
+    },
+    {
+      "at": 1.4,
+      "actor": "hermes",
+      "action": "afterimage",
+      "duration": 0.55,
+      "count": 5
+    },
+    {
+      "at": 1.8,
+      "actor": "loki",
+      "action": "play",
+      "clip": "punch"
+    },
+    {
+      "at": 1.8,
+      "actor": "hermes",
+      "action": "play",
+      "clip": "punch"
     },
     {
       "at": 2,
@@ -118,26 +149,98 @@
       "color": "#8a7a5a"
     },
     {
-      "at": 3.2,
+      "at": 2,
       "actor": "loki",
       "action": "play",
       "clip": "knocked"
     },
     {
-      "at": 3.2,
+      "at": 2,
       "actor": "hermes",
       "action": "play",
       "clip": "knocked"
+    },
+    {
+      "at": 3.4,
+      "actor": "loki",
+      "action": "play",
+      "clip": "stance"
+    },
+    {
+      "at": 3.4,
+      "actor": "hermes",
+      "action": "play",
+      "clip": "stance"
     }
   ],
   "tracks": {
+    "actors.loki.x": [
+      [
+        0,
+        420
+      ],
+      [
+        0.8,
+        420
+      ],
+      [
+        1.95,
+        478,
+        "easeIn"
+      ],
+      [
+        2,
+        478
+      ],
+      [
+        2.5,
+        362,
+        "easeOut"
+      ],
+      [
+        5,
+        362
+      ]
+    ],
+    "actors.hermes.x": [
+      [
+        0,
+        660
+      ],
+      [
+        0.8,
+        660
+      ],
+      [
+        1.95,
+        602,
+        "easeIn"
+      ],
+      [
+        2,
+        602
+      ],
+      [
+        2.5,
+        718,
+        "easeOut"
+      ],
+      [
+        5,
+        718
+      ]
+    ],
     "props.dagger.x": [
       [
         0,
         480
       ],
       [
-        1.8,
+        0.8,
+        480
+      ],
+      [
+        2,
         540
       ]
     ],
@@ -147,7 +250,11 @@
         600
       ],
       [
-        1.8,
+        0.8,
+        600
+      ],
+      [
+        2,
         540
       ]
     ],
@@ -157,11 +264,11 @@
         1
       ],
       [
-        1.9,
+        1.95,
         1
       ],
       [
-        2,
+        2.05,
         0
       ]
     ],
@@ -171,11 +278,11 @@
         1
       ],
       [
-        1.9,
+        1.95,
         1
       ],
       [
-        2,
+        2.05,
         0
       ]
     ]

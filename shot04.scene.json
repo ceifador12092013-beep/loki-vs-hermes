@@ -37,7 +37,7 @@
     {
       "id": "loki3",
       "character": "loki",
-      "x": 200,
+      "x": 150,
       "y": 1640,
       "scale": 1.35,
       "opacity": 0
@@ -62,6 +62,30 @@
     {
       "at": 0,
       "actor": "loki",
+      "action": "face",
+      "direction": "right"
+    },
+    {
+      "at": 0,
+      "actor": "hermes",
+      "action": "face",
+      "direction": "left"
+    },
+    {
+      "at": 0,
+      "actor": "loki2",
+      "action": "face",
+      "direction": "right"
+    },
+    {
+      "at": 0,
+      "actor": "loki3",
+      "action": "face",
+      "direction": "right"
+    },
+    {
+      "at": 0,
+      "actor": "loki",
       "action": "play",
       "clip": "point"
     },
@@ -69,7 +93,7 @@
       "at": 0,
       "actor": "hermes",
       "action": "play",
-      "clip": "idle"
+      "clip": "stance"
     },
     {
       "at": 1,
@@ -81,7 +105,7 @@
       "at": 1.2,
       "actor": "loki2",
       "action": "play",
-      "clip": "stance"
+      "clip": "power"
     },
     {
       "at": 1.4,
@@ -102,7 +126,7 @@
       "at": 1.4,
       "action": "fx",
       "type": "stars",
-      "x": 200,
+      "x": 150,
       "y": 1300,
       "duration": 0.7,
       "scale": 1.3
@@ -114,16 +138,65 @@
       "clip": "laugh"
     },
     {
-      "at": 4,
+      "at": 3.4,
       "actor": "hermes",
       "action": "play",
       "clip": "think"
     },
     {
+      "at": 4.2,
+      "actor": "hermes",
+      "action": "play",
+      "clip": "stance"
+    },
+    {
+      "at": 4.6,
+      "actor": "hermes",
+      "action": "play",
+      "clip": "run"
+    },
+    {
+      "at": 4.6,
+      "actor": "hermes",
+      "action": "afterimage",
+      "duration": 0.4,
+      "count": 5
+    },
+    {
       "at": 5,
       "actor": "hermes",
       "action": "play",
-      "clip": "point"
+      "clip": "punch"
+    },
+    {
+      "at": 5.1,
+      "action": "fx",
+      "type": "impact",
+      "x": 520,
+      "y": 1300,
+      "duration": 0.5,
+      "scale": 1.2
+    },
+    {
+      "at": 5.1,
+      "action": "fx",
+      "type": "smoke",
+      "x": 480,
+      "y": 1400,
+      "duration": 0.9,
+      "scale": 1.6
+    },
+    {
+      "at": 5.5,
+      "actor": "loki",
+      "action": "play",
+      "clip": "laugh"
+    },
+    {
+      "at": 5.6,
+      "actor": "hermes",
+      "action": "play",
+      "clip": "stance"
     },
     {
       "at": 7,
@@ -147,11 +220,11 @@
         0.85
       ],
       [
-        6.5,
+        5.1,
         0.85
       ],
       [
-        7,
+        5.45,
         0
       ]
     ],
@@ -175,6 +248,34 @@
       [
         7,
         0
+      ]
+    ],
+    "actors.hermes.x": [
+      [
+        0,
+        770
+      ],
+      [
+        4.6,
+        770
+      ],
+      [
+        5,
+        595,
+        "easeOut"
+      ],
+      [
+        5.6,
+        595
+      ],
+      [
+        6.4,
+        720,
+        "easeInOut"
+      ],
+      [
+        8,
+        720
       ]
     ]
   }

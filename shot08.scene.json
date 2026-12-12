@@ -56,6 +56,18 @@
     {
       "at": 0,
       "actor": "loki",
+      "action": "face",
+      "direction": "right"
+    },
+    {
+      "at": 0,
+      "actor": "hermes",
+      "action": "face",
+      "direction": "left"
+    },
+    {
+      "at": 0,
+      "actor": "loki",
       "action": "play",
       "clip": "power"
     },
@@ -63,7 +75,7 @@
       "at": 0,
       "actor": "hermes",
       "action": "play",
-      "clip": "power"
+      "clip": "stance"
     },
     {
       "at": 1,
@@ -97,6 +109,40 @@
       "clip": "point"
     },
     {
+      "at": 2.2,
+      "actor": "hermes",
+      "action": "play",
+      "clip": "stance"
+    },
+    {
+      "at": 2.6,
+      "actor": "hermes",
+      "action": "play",
+      "clip": "jump"
+    },
+    {
+      "at": 2.6,
+      "actor": "hermes",
+      "action": "afterimage",
+      "duration": 0.6,
+      "count": 5
+    },
+    {
+      "at": 3.3,
+      "actor": "hermes",
+      "action": "play",
+      "clip": "stance"
+    },
+    {
+      "at": 3.5,
+      "action": "fx",
+      "type": "stars",
+      "x": 640,
+      "y": 1450,
+      "duration": 0.6,
+      "scale": 1.1
+    },
+    {
       "at": 0,
       "action": "camera",
       "x": 540,
@@ -124,6 +170,49 @@
         0
       ]
     ],
+    "actors.hermes.x": [
+      [
+        0,
+        770
+      ],
+      [
+        2.6,
+        770
+      ],
+      [
+        3.2,
+        855,
+        "easeOut"
+      ],
+      [
+        5,
+        855
+      ]
+    ],
+    "actors.hermes.y": [
+      [
+        0,
+        1640
+      ],
+      [
+        2.6,
+        1640
+      ],
+      [
+        2.9,
+        1450,
+        "easeOut"
+      ],
+      [
+        3.2,
+        1640,
+        "easeIn"
+      ],
+      [
+        5,
+        1640
+      ]
+    ],
     "props.serpent.opacity": [
       [
         0,
@@ -140,6 +229,77 @@
       [
         5,
         1
+      ]
+    ],
+    "props.serpent.x": [
+      [
+        1.2,
+        310
+      ],
+      [
+        3.4,
+        565,
+        "easeInOut"
+      ],
+      [
+        5,
+        565
+      ]
+    ],
+    "props.serpent.y": [
+      [
+        1.2,
+        1500
+      ],
+      [
+        1.7,
+        1478
+      ],
+      [
+        2.2,
+        1502
+      ],
+      [
+        2.7,
+        1478
+      ],
+      [
+        3.2,
+        1502
+      ],
+      [
+        3.7,
+        1488
+      ],
+      [
+        5,
+        1495
+      ]
+    ],
+    "props.serpent.rotation": [
+      [
+        1.2,
+        0
+      ],
+      [
+        1.7,
+        -7
+      ],
+      [
+        2.2,
+        6
+      ],
+      [
+        2.7,
+        -7
+      ],
+      [
+        3.2,
+        6
+      ],
+      [
+        5,
+        0
       ]
     ]
   }

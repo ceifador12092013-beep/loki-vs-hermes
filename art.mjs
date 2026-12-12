@@ -184,6 +184,13 @@ export const DUST = `<g fill="#9a97a3">
 <ellipse cx="50" cy="30" rx="58" ry="24" opacity="0.7"/>
 </g>`;
 
+// Sleep "Zzz" (S11: caduceus puts Loki to sleep), centred on origin.
+export const ZZZ = `<g font-family="DejaVu Sans, sans-serif" font-weight="900" fill="#a7c8ff" stroke="${INK}" stroke-width="5" paint-order="stroke">
+<text x="-60" y="40" font-size="64">Z</text>
+<text x="-5" y="-15" font-size="88">Z</text>
+<text x="60" y="-85" font-size="118">Z</text>
+</g>`;
+
 // ---- Text overlays ----
 export function bigText(lines, { y = 500, size = 110, gap = 130, fill = YELLOW, stroke = "#111111", sw = 12 } = {}) {
   const ts = lines.map((t, i) =>

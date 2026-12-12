@@ -31,7 +31,7 @@
     {
       "id": "caduceus",
       "art": "<g>\n<rect x=\"-7\" y=\"-190\" width=\"14\" height=\"380\" rx=\"6\" fill=\"#c9a227\" stroke=\"#241f2e\" stroke-width=\"3\"/>\n<circle cx=\"0\" cy=\"-196\" r=\"16\" fill=\"#ffd23f\" stroke=\"#241f2e\" stroke-width=\"3\"/>\n<path d=\"M-12,-180 C-50,-210 -70,-200 -78,-170 C-55,-175 -35,-165 -14,-155 Z\" fill=\"#ffffff\" stroke=\"#241f2e\" stroke-width=\"3\" stroke-linejoin=\"round\"/>\n<path d=\"M12,-180 C50,-210 70,-200 78,-170 C55,-175 35,-165 14,-155 Z\" fill=\"#ffffff\" stroke=\"#241f2e\" stroke-width=\"3\" stroke-linejoin=\"round\"/>\n<path d=\"M0,-150 C-38,-110 38,-70 0,-30 C-38,10 38,50 0,90 C-20,110 -28,130 -20,150\" fill=\"none\" stroke=\"#2e8b57\" stroke-width=\"9\" stroke-linecap=\"round\"/>\n<path d=\"M0,-150 C38,-110 -38,-70 0,-30 C38,10 -38,50 0,90 C20,110 28,130 20,150\" fill=\"none\" stroke=\"#39d353\" stroke-width=\"9\" stroke-linecap=\"round\"/>\n<circle cx=\"-20\" cy=\"150\" r=\"9\" fill=\"#2e8b57\" stroke=\"#241f2e\" stroke-width=\"2.5\"/>\n<circle cx=\"20\" cy=\"150\" r=\"9\" fill=\"#39d353\" stroke=\"#241f2e\" stroke-width=\"2.5\"/>\n</g>",
-      "x": 620,
+      "x": 640,
       "y": 1300,
       "scale": 0.8,
       "rotation": -30,
@@ -56,23 +56,39 @@
     {
       "at": 0,
       "actor": "loki",
+      "action": "face",
+      "direction": "right"
+    },
+    {
+      "at": 0,
+      "actor": "hermes",
+      "action": "face",
+      "direction": "left"
+    },
+    {
+      "at": 0,
+      "actor": "loki",
       "action": "play",
-      "clip": "idle"
+      "clip": "stance"
     },
     {
       "at": 0,
       "actor": "hermes",
       "action": "play",
-      "clip": "idle"
+      "clip": "stance"
     },
     {
       "at": 0.8,
       "actor": "hermes",
-      "action": "walkTo",
-      "x": 600,
-      "y": 1640,
-      "duration": 0.7,
+      "action": "play",
       "clip": "run"
+    },
+    {
+      "at": 0.8,
+      "actor": "hermes",
+      "action": "afterimage",
+      "duration": 0.65,
+      "count": 5
     },
     {
       "at": 1.5,
@@ -108,7 +124,7 @@
       "scale": 1.3
     },
     {
-      "at": 1.7,
+      "at": 1.6,
       "actor": "loki",
       "action": "play",
       "clip": "knocked"
@@ -120,19 +136,113 @@
       "amount": 14
     },
     {
+      "at": 2.2,
+      "actor": "hermes",
+      "action": "play",
+      "clip": "stance"
+    },
+    {
       "at": 2.8,
       "actor": "loki",
       "action": "play",
-      "clip": "idle"
-    },
-    {
-      "at": 3.2,
-      "actor": "hermes",
-      "action": "walkTo",
-      "x": 700,
-      "y": 1640,
-      "duration": 1,
-      "clip": "walk"
+      "clip": "stance"
     }
-  ]
+  ],
+  "tracks": {
+    "actors.hermes.x": [
+      [
+        0,
+        700
+      ],
+      [
+        0.8,
+        700
+      ],
+      [
+        1.45,
+        600,
+        "easeOut"
+      ],
+      [
+        3.2,
+        600
+      ],
+      [
+        4,
+        680,
+        "easeInOut"
+      ],
+      [
+        5,
+        680
+      ]
+    ],
+    "actors.loki.x": [
+      [
+        0,
+        480
+      ],
+      [
+        1.6,
+        480
+      ],
+      [
+        1.95,
+        402,
+        "easeOut"
+      ],
+      [
+        5,
+        402
+      ]
+    ],
+    "props.caduceus.x": [
+      [
+        0,
+        640
+      ],
+      [
+        0.8,
+        640
+      ],
+      [
+        1.45,
+        545
+      ],
+      [
+        1.6,
+        520
+      ],
+      [
+        2.2,
+        555
+      ],
+      [
+        4,
+        635
+      ]
+    ],
+    "props.caduceus.rotation": [
+      [
+        0,
+        -30
+      ],
+      [
+        1.45,
+        -30
+      ],
+      [
+        1.6,
+        -95
+      ],
+      [
+        2.2,
+        -45
+      ],
+      [
+        5,
+        -30
+      ]
+    ]
+  }
 }

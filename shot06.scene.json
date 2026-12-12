@@ -54,6 +54,18 @@
   "script": [
     {
       "at": 0,
+      "actor": "loki",
+      "action": "face",
+      "direction": "right"
+    },
+    {
+      "at": 0,
+      "actor": "hermes",
+      "action": "face",
+      "direction": "left"
+    },
+    {
+      "at": 0,
       "actor": "hermes",
       "action": "play",
       "clip": "stance"
@@ -76,20 +88,30 @@
     {
       "at": 1.2,
       "actor": "hermes",
-      "action": "walkTo",
-      "x": 520,
-      "y": 1640,
-      "duration": 2.5,
+      "action": "play",
       "clip": "run"
     },
     {
       "at": 1.2,
-      "actor": "loki",
-      "action": "walkTo",
-      "x": 200,
-      "y": 1640,
-      "duration": 2.5,
-      "clip": "walk"
+      "actor": "hermes",
+      "action": "afterimage",
+      "duration": 0.8,
+      "count": 5
+    },
+    {
+      "at": 1.65,
+      "action": "fx",
+      "type": "burst",
+      "x": 430,
+      "y": 1350,
+      "duration": 0.6,
+      "scale": 1.3
+    },
+    {
+      "at": 2.1,
+      "actor": "hermes",
+      "action": "play",
+      "clip": "stance"
     },
     {
       "at": 3.8,
@@ -99,9 +121,51 @@
     }
   ],
   "tracks": {
+    "actors.hermes.x": [
+      [
+        0,
+        770
+      ],
+      [
+        1.2,
+        770
+      ],
+      [
+        2,
+        520,
+        "easeOut"
+      ],
+      [
+        5,
+        520
+      ]
+    ],
+    "actors.loki.x": [
+      [
+        0,
+        310
+      ],
+      [
+        1.2,
+        310
+      ],
+      [
+        2.2,
+        200,
+        "easeInOut"
+      ],
+      [
+        5,
+        200
+      ]
+    ],
     "props.flame.opacity": [
       [
         0,
+        1
+      ],
+      [
+        1.65,
         1
       ],
       [
@@ -111,6 +175,20 @@
       [
         4.8,
         0
+      ]
+    ],
+    "props.flame.scale": [
+      [
+        0,
+        1
+      ],
+      [
+        1.65,
+        1.35
+      ],
+      [
+        2.2,
+        0.8
       ]
     ]
   }

@@ -55,6 +55,18 @@
     {
       "at": 0,
       "actor": "loki",
+      "action": "face",
+      "direction": "right"
+    },
+    {
+      "at": 0,
+      "actor": "hermes",
+      "action": "face",
+      "direction": "left"
+    },
+    {
+      "at": 0,
+      "actor": "loki",
       "action": "play",
       "clip": "power"
     },
@@ -62,7 +74,7 @@
       "at": 0,
       "actor": "hermes",
       "action": "play",
-      "clip": "idle"
+      "clip": "stance"
     },
     {
       "at": 0,
@@ -106,9 +118,34 @@
       "actor": "hermes",
       "action": "play",
       "clip": "scared"
+    },
+    {
+      "at": 4.8,
+      "actor": "hermes",
+      "action": "play",
+      "clip": "stance"
     }
   ],
   "tracks": {
+    "actors.hermes.x": [
+      [
+        0,
+        770
+      ],
+      [
+        0.5,
+        770
+      ],
+      [
+        2.5,
+        845,
+        "easeInOut"
+      ],
+      [
+        5.5,
+        845
+      ]
+    ],
     "props.sphere.scale": [
       [
         0,

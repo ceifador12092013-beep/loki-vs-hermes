@@ -14,14 +14,14 @@
     {
       "id": "loki",
       "character": "loki",
-      "x": 310,
+      "x": 248,
       "y": 1640,
       "scale": 1.35
     },
     {
       "id": "hermes",
       "character": "hermes",
-      "x": 770,
+      "x": 420,
       "y": 1640,
       "scale": 1.2,
       "flip": true
@@ -31,7 +31,7 @@
     {
       "id": "dust",
       "art": "<g fill=\"#9a97a3\">\n<ellipse cx=\"-90\" cy=\"10\" rx=\"70\" ry=\"34\" opacity=\"0.85\"/>\n<ellipse cx=\"0\" cy=\"-16\" rx=\"90\" ry=\"44\" opacity=\"0.9\"/>\n<ellipse cx=\"95\" cy=\"8\" rx=\"66\" ry=\"30\" opacity=\"0.85\"/>\n<ellipse cx=\"-40\" cy=\"28\" rx=\"60\" ry=\"26\" opacity=\"0.7\"/>\n<ellipse cx=\"50\" cy=\"30\" rx=\"58\" ry=\"24\" opacity=\"0.7\"/>\n</g>",
-      "x": 310,
+      "x": 248,
       "y": 1600,
       "scale": 1.2,
       "z": 4
@@ -53,6 +53,24 @@
   ],
   "script": [
     {
+      "at": 0,
+      "actor": "loki",
+      "action": "face",
+      "direction": "right"
+    },
+    {
+      "at": 0,
+      "actor": "hermes",
+      "action": "face",
+      "direction": "left"
+    },
+    {
+      "at": 0,
+      "actor": "hermes",
+      "action": "play",
+      "clip": "stance"
+    },
+    {
       "at": 0.2,
       "actor": "loki",
       "action": "fall",
@@ -70,7 +88,7 @@
       "at": 1,
       "action": "fx",
       "type": "dust",
-      "x": 310,
+      "x": 248,
       "y": 1600,
       "duration": 1.2,
       "scale": 1.5
@@ -82,11 +100,23 @@
       "clip": "cheer"
     },
     {
+      "at": 2.8,
+      "actor": "hermes",
+      "action": "play",
+      "clip": "stance"
+    },
+    {
       "at": 3.6,
       "actor": "loki",
       "action": "play",
       "clip": "rise",
       "duration": 1.2
+    },
+    {
+      "at": 3.6,
+      "actor": "loki",
+      "action": "face",
+      "direction": "right"
     },
     {
       "at": 4,
@@ -96,6 +126,25 @@
     }
   ],
   "tracks": {
+    "actors.hermes.x": [
+      [
+        0,
+        420
+      ],
+      [
+        1.2,
+        420
+      ],
+      [
+        2,
+        560,
+        "easeInOut"
+      ],
+      [
+        5,
+        560
+      ]
+    ],
     "props.dust.opacity": [
       [
         0,
